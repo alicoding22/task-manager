@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لیست کارها</title>
+    <link rel="stylesheet" href="ali.css">
+    <script src="ali.js" defer></script>
+</head>
+<body>
+
+    <main class="app">
+
+        <header class="header">
+            <div class="brand-mark">✓</div>
+            <div>
+                <h1>لیست کارها</h1>
+                <p>کارهای روزانه‌ات را مدیریت کن</p>
+            </div>
+        </header>
+
+        <section class="summary">
+            <div>
+                <span class="summary-label">کارهای فعال باقی‌مانده</span>
+                <strong id="remainingCount">۰</strong>
+            </div>
+            <span class="summary-icon">✦</span>
+        </section>
+
+        <form class="add-form" id="taskForm">
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="عنوان کار جدید را وارد کن..."
+                autocomplete="off"
+            >
+            <button type="submit" id="addButton" disabled>
+                افزودن
+            </button>
+        </form>
+
+        <section class="tasks-section">
+
+            <div class="section-heading">
+                <h2>کارهای من</h2>
+                <span class="total-count" id="totalCount">۰ کار</span>
+            </div>
+
+            <nav class="filters">
+                <button type="button" class="filter active" data-filter="all">
+                    همه
+                </button>
+
+                <button type="button" class="filter" data-filter="active">
+                    فعال
+                </button>
+
+                <button type="button" class="filter" data-filter="done">
+                    انجام‌شده
+                </button>
+            </nav>
+
+            <ul class="task-list" id="taskList"></ul>
+
+            <div class="empty-state" id="emptyState">
+                <div class="empty-icon">☷</div>
+                <strong>هنوز کاری ثبت نکردی</strong>
+                <p>اولین کارت را از قسمت بالا اضافه کن.</p>
+            </div>
+
+        </section>
+
+        <footer class="footer">
+            <span>قدم‌های کوچک، نتیجه‌های بزرگ</span>
+
+            <button type="button" class="clear-button" id="clearDone">
+                پاک کردن انجام‌شده‌ها
+            </button>
+        </footer>
+
+    </main>
+
+</body>
+</html>
